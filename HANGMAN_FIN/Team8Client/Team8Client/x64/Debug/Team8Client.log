@@ -1,0 +1,8 @@
+﻿  Client.c
+I:\BackUp\OneDrive - 선문대학교\수업자료\2-1학기\기초프로젝트I(PBL)\팀프로젝트\HANGMAN_FIN\Team8Client\Team8Client\Client.c(105,44): warning C4267: '함수': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+I:\BackUp\OneDrive - 선문대학교\수업자료\2-1학기\기초프로젝트I(PBL)\팀프로젝트\HANGMAN_FIN\Team8Client\Team8Client\Client.c(144,41): warning C4267: '함수': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+I:\BackUp\OneDrive - 선문대학교\수업자료\2-1학기\기초프로젝트I(PBL)\팀프로젝트\HANGMAN_FIN\Team8Client\Team8Client\Client.c(198,33): warning C4267: '함수': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+I:\BackUp\OneDrive - 선문대학교\수업자료\2-1학기\기초프로젝트I(PBL)\팀프로젝트\HANGMAN_FIN\Team8Client\Team8Client\Client.c(243,56): warning C4267: '함수': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+I:\BackUp\OneDrive - 선문대학교\수업자료\2-1학기\기초프로젝트I(PBL)\팀프로젝트\HANGMAN_FIN\Team8Client\Team8Client\Client.c(244,56): warning C4267: '함수': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+I:\BackUp\OneDrive - 선문대학교\수업자료\2-1학기\기초프로젝트I(PBL)\팀프로젝트\HANGMAN_FIN\Team8Client\Team8Client\Client.c(273,57): warning C4267: '함수': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  Team8Client.vcxproj -> I:\BackUp\OneDrive - 선문대학교\수업자료\2-1학기\기초프로젝트I(PBL)\팀프로젝트\HANGMAN_FIN\Team8Client\x64\Debug\Team8Client.exe
