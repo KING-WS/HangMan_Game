@@ -128,4 +128,4 @@ HANGMAN_FIN/
 ## 📝 참고 자료
 
 - [WinSock2 소켓 프로그래밍 참고](https://bluishy.tistory.com/16)
-- 생성형 AI (코드 작성 보조)
+- 생성형 AI (README 작성 보조)
